@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_widget_action_light.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\widget_action_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_widget_logo_dot.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\widget_logo_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syncspend.app-debug-73:/layout_widget_sync_spend.xml.flat",
+        "source": "com.syncspend.app-main-75:/layout/widget_sync_spend.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_widget_background.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\widget_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\xml_sync_spend_widget_info.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\xml\\sync_spend_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\layout_widget_sync_spend_wide.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\layout\\widget_sync_spend_wide.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_widget_action_dark.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\widget_action_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\drawable_ic_logo.png.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\drawable\\ic_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\layout_widget_sync_spend.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\layout\\widget_sync_spend.xml"
+    },
+    {
+        "merged": "com.syncspend.app-debug-73:/layout_widget_sync_spend_wide.xml.flat",
+        "source": "com.syncspend.app-main-75:/layout/widget_sync_spend_wide.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-debug-73:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\TuF\\.gradle\\daemon\\9.0.0\\com.syncspend.app-main-75:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]

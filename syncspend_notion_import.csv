@@ -1,0 +1,11 @@
+Name,Date,Type,Amount,Account,Person,Note
+Fi Federal opening balance,2026-03-29,Income,4.75,Fi Federal,,Opening bank balance from SyncSpend export
+SBI opening balance,2026-03-29,Income,0,SBI,,Opening bank balance from SyncSpend export
+Slice Savings opening balance,2026-03-29,Income,0,Slice Savings,,Opening bank balance from SyncSpend export
+Slice Credit Card outstanding,2026-03-29,Expense,14903,Slice Credit Card,,Opening credit card outstanding from SyncSpend export
+Super Card outstanding,2026-03-29,Expense,2200,Super Card,,Opening credit card outstanding from SyncSpend export
+SBM Novio Card outstanding,2026-03-29,Expense,2180,SBM Novio Card,,Opening credit card outstanding from SyncSpend export
+Abijith KS payable,2026-03-29,Expense,300,,Abijith KS,Opening amount you need to pay
+Sreelakshmi payable,2026-03-29,Expense,2900,,Sreelakshmi,Opening amount you need to pay
+T YOO receivable,2026-03-29,Lent,73900,,T YOO,Opening amount owed to you
+Home (Parents) receivable,2026-03-29,Lent,680,,Home (Parents),Opening amount owed to you

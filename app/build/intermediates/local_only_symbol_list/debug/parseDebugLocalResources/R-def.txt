@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_logo
+drawable widget_action_dark
+drawable widget_action_light
+drawable widget_background
+drawable widget_logo_dot
+id widgetBankOne
+id widgetBankThree
+id widgetBankTwo
+id widgetExpenseButton
+id widgetIncomeButton
+id widgetNetWorth
+id widgetPay
+id widgetReceive
+id widgetTitle
+layout widget_sync_spend
+layout widget_sync_spend_wide
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.SyncSpend
+xml sync_spend_widget_info

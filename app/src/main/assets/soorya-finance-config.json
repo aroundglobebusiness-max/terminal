@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "generated": "2026-04-04",
+    "source": "sms_export_1775243694972.json",
+    "total_sms_analysed": 13503,
+    "owner": "Sooryanarayanan S"
+  },
+
+  "accounts": [
+    {
+      "id": "federal",
+      "name": "Federal Bank",
+      "type": "savings",
+      "last_four": "9547",
+      "sender_patterns": ["FEDBNK", "FedFiB"],
+      "credit_pattern": "you've received INR",
+      "debit_pattern": "sent via UPI",
+      "balance": 0,
+      "note": "Primary account. Account XXXXXXXX9547"
+    },
+    {
+      "id": "slice_savings",
+      "name": "Slice Savings",
+      "type": "savings",
+      "last_four": "0654",
+      "sender_patterns": ["SLCEIT"],
+      "credit_pattern": "received in slice A/c xx0654",
+      "debit_pattern": "sent from a/c xx0654",
+      "balance": 0,
+      "note": "Slice savings account"
+    },
+    {
+      "id": "slice_cc",
+      "name": "Slice Credit Card",
+      "type": "credit_card",
+      "sender_patterns": ["SLCEIT"],
+      "transaction_pattern": "slice credit card transaction",
+      "bill_pattern": "is due on your slice credit card",
+      "outstanding": 0,
+      "billing_cycle_start": 21,
+      "billing_cycle_end": 20,
+      "due_day": 5,
+      "bill_sender": "CP-SLCEIT-S",
+      "note": "Cycle: 21st to 20th next month. Due: 5th."
+    },
+    {
+      "id": "sbm_novio",
+      "name": "SBM Novio Credit Card",
+      "type": "credit_card",
+      "last_four": "5862",
+      "sender_patterns": ["SBMIND"],
+      "transaction_pattern": "SBM novio Credit card ending with 5862",
+      "payment_pattern": "Payment credit received",
+      "outstanding": 401,
+      "billing_cycle_start": 1,
+      "billing_cycle_end": 31,
+      "due_day": 15,
+      "bill_sender": "JX-SBMIND-S",
+      "note": "Cycle: 1st to last. Bill on 1st. Due 15th. Current due: ₹401"
+    },
+    {
+      "id": "supercard",
+      "name": "SuperCard (Utkarsh SFBL)",
+      "type": "credit_card",
+      "last_four": "1857",
+      "sender_patterns": ["UTKSPR", "UTKBNK"],
+      "transaction_pattern": "SuperCard",
+      "outstanding": 0,
+      "billing_cycle_start": 1,
+      "billing_cycle_end": 31,
+      "due_day": 15,
+      "note": "Cycle: 1st to last. Due 15th."
+    },
+    {
+      "id": "sbi",
+      "name": "SBI",
+      "type": "savings",
+      "last_four": "4432",
+      "sender_patterns": ["SBIUPI", "CBSSBI", "SBIPSG", "ATMSBI"],
+      "credit_pattern": "credited by Rs",
+      "debit_pattern": "debited by",
+      "balance": 0,
+      "note": "Account X4432"
+    }
+  ],
+
+  "my_upi_ids": [
+    "sooryanarayanan210-1@okhdfcbank",
+    "sooryanarayanan210-2@oksbi",
+    "sooryanarayanan210@okaxis",
+    "sooryanarayanan210@okicici",
+    "Sooryanarayanan",
+    "SOORYANARAYANAN",
+    "Sooryanarayanan S",
+    "SOORYANARAYANAN S"
+  ],
+
+  "self_transfer_logic": {
+    "description": "If debit SMS recipient matches any my_upi_ids → self transfer",
+    "hold_if_ambiguous": true,
+    "auto_match_window_seconds": 300,
+    "note": "Federal sends to 'Sooryanarayanan' = Slice savings (xx0654) most commonly. If both accounts have balance, hold for confirmation."
+  },
+
+  "people": [
+    {
+      "id": "rejani_sunilmon",
+      "name": "Rejani Sunilmon",
+      "aliases": ["REJANI SUNILMON", "REJANI  SUNILMO", "Rejani Sunilmon"],
+      "type": "family",
+      "relationship": "Mother (likely — pays most frequently, 53 times)",
+      "direction": "pays_me",
+      "balance": 0,
+      "note": "Most frequent payer. Not a debtor — family money. Do not track as 'owes me'."
+    },
+    {
+      "id": "sunilmon_pr",
+      "name": "Sunilmon P R",
+      "aliases": ["SUNILMON P R", "Sunilmon P R"],
+      "type": "family",
+      "relationship": "Father (likely)",
+      "direction": "pays_me",
+      "balance": 0,
+      "note": "Second most frequent payer. Family money."
+    },
+    {
+      "id": "anandhu_pradeep",
+      "name": "Anandhu Pradeep",
+      "aliases": ["ANANDHU PRADEEP", "anandhupradeep2026", "ANANDHU PRADEEP R"],
+      "type": "person",
+      "direction": "both",
+      "balance": 80000,
+      "balance_direction": "owes_me",
+      "note": "Owes you ₹80,000. Has paid ₹13,000 (anandhupradeep2026). You also pay him from SBI (11 times — likely expenses you cover for him)."
+    },
+    {
+      "id": "sreelakshmi",
+      "name": "Sreelakshmi",
+      "aliases": ["SREELAKSHMI N P", "SREELEKSHMI N PRABHU", "SREELEKSHMI N PR", "SREELAKSHMI N PR", "lachuz"],
+      "type": "person",
+      "direction": "both",
+      "balance": 0,
+      "note": "'lachuz' appeared once in SBI debit — likely her UPI ID. You pay her from Federal and SBI. She occasionally pays into Slice (VM-SLCEIT-T shows SREELEKSHMI N PRABHU → Slice)."
+    },
+    {
+      "id": "chrispin",
+      "name": "Chrispin",
+      "aliases": ["CHRISPIN  P MAT", "CHRISPIN P MAT"],
+      "type": "person",
+      "direction": "both",
+      "balance": 10,
+      "balance_direction": "i_owe",
+      "note": "You paid ₹10 twice (₹20 total). Unclear if they owe you or you owe them — confirm manually."
+    },
+    {
+      "id": "jeevan_thomas",
+      "name": "Jeevan J Thomas",
+      "aliases": ["JEEVAN J THOMAS"],
+      "type": "person",
+      "direction": "i_pay",
+      "balance": 3030,
+      "balance_direction": "i_paid_for",
+      "note": "You paid ₹3030 from Federal on 01-04-2026."
+    },
+    {
+      "id": "abhijith",
+      "name": "Abhijith R",
+      "aliases": ["ABHIJITH R"],
+      "type": "person",
+      "direction": "pays_me",
+      "balance": 0,
+      "note": "Paid you ₹43,500 on 03-04-2026. One-time or regular — confirm."
+    }
+  ],
+
+  "merchant_categories": {
+    "fuel": [
+      "Sufashna fuels", "Pottukulam fuels", "Varsha fuels", "Pamba fuels",
+      "VARSHA FUELS", "HPCL", "pamba", "fuels"
+    ],
+    "food_supplies": [
+      "Sarathy food products", "Jm black pepper", "bisna beef stall",
+      "New mancherikalam jjs hyp", "BAKED CAKES AND", "GOLDEN BAKERS",
+      "Baked cakes", "Mr bakery"
+    ],
+    "restaurant": [
+      "Hotel dear chachan", "Amaan Juice World", "Amaan Juice Wor",
+      "Swiggy", "Hotel", "Chenganangeri"
+    ],
+    "construction_infra": [
+      "Pottukulam infra and stru", "Pottukulam infra and structurals",
+      "Polar projects", "TOMS MOTORS", "M/S TOMS MOTORS"
+    ],
+    "personal_care": [
+      "Global fitness", "Kunnel auto spa"
+    ],
+    "online_shopping": [
+      "Flipkart", "FLIPKART", "FLIPKART INTERNET PVT L",
+      "MYNTRA", "MYNTRADESIGNSPVTLTD", "Amazon", "Meesho"
+    ],
+    "entertainment": [
+      "BOOKMYSHOW", "Dreamplug"
+    ],
+    "utilities": [
+      "Kerala State Electricity", "KSEB", "Jio", "jiomobility",
+      "IRCTC", "irctctourism", "E Treasury", "ETREASURYKERALA"
+    ],
+    "cc_bill_payment": [
+      "CRED Club", "CRED", "slice small fin", "Utkarsh Small F",
+      "Utkarsh SuperCa", "SBM BANK"
+    ],
+    "person_merchant": [
+      "Mr kuriakose", "Mr KURIAKOSE  K", "Mr km george", "Mr K M G",
+      "Mrs alwaf shafeek", "Jaison", "Vinod", "Aktar hussain",
+      "AKTAR HU", "Mr riju ibrahim", "Mr biju pa", "Princy mohandas",
+      "MUHAMMED", "Molu"
+    ]
+  },
+
+  "sms_filter_rules": {
+    "include_sender_suffix": ["S", "T"],
+    "exclude_sender_suffix": ["P"],
+    "strip_otp": true,
+    "otp_keywords": ["OTP", "one time", "passcode", "verif", "authenticat", "login code"],
+    "spam_patterns": [
+      "complete kyc", "avail offer", "click here", "bit.ly", "loan ready",
+      "credited to your wallet", "win cash", "rummy", "IPL match",
+      "pre-approved loan", "instant loan", "hu2.in", "lv0."
+    ],
+    "promotional_prefixes": ["JD-620016", "JK-620016", "JX-620016"]
+  },
+
+  "cc_bill_auto_match": {
+    "description": "When CC payment received (e.g. SBM ₹1779), look for debit of same amount within ±24hrs from any savings account",
+    "example": {
+      "trigger": "SBM novio Payment credit received INR 1779",
+      "match": "Federal Bank sent via UPI ₹1779 to CRED Club",
+      "action": "Debit Federal by 1779, Reduce SBM outstanding by 1779"
+    },
+    "tolerance_seconds": 86400,
+    "cc_bill_recipients": ["CRED Club", "CRED", "slice small fin", "Utkarsh Small F", "Utkarsh SuperCa"]
+  },
+
+  "stats_from_sms": {
+    "total_messages": 13503,
+    "financial_transactions": 2802,
+    "promotional_filtered": 924,
+    "otps_stripped": 154,
+    "spam_blocked": 131,
+    "slice_cc_last_month_spend": 54415,
+    "sbm_current_outstanding": 401,
+    "supercard_last_month_spend": 1967,
+    "top_slice_merchant": "Sufashna fuels (30 transactions)",
+    "most_frequent_payer": "Rejani Sunilmon (53 times)"
+  }
+}
