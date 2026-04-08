@@ -11,12 +11,12 @@ class EncryptedSecrets(context: Context) {
 
     fun getToken(): String {
         val stored = prefs.getString("notion_token", "") ?: ""
-        return stored.ifBlank { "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" }
+        return stored.ifBlank { "ntn" }
     }
 
     fun getDbId(): String {
         val stored = prefs.getString("notion_db_id", "") ?: ""
-        return normalizeNotionDatabaseId(stored.ifBlank { "3329f8e6896c8061a934e0ecf8e2e29e" })
+        return normalizeNotionDatabaseId(stored.ifBlank { "33" })
     }
 }
 
